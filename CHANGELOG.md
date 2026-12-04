@@ -1,5 +1,17 @@
 # Changelog
 
+## [Release 1.1.2]
+
+Added:
+
+- The Worldcore and The Gearhold are now in the plan picker, with
+  their boss maps and boss and add pictures.
+- Works on game versions 12.1.7 and 12.2.0.
+
+Updates:
+
+- The addon download is smaller.
+
 ## [Release 1.1.1]
 
 Bugs:

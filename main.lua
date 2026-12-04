@@ -543,6 +543,8 @@ function Raidstrats:SaveImportedPlan(data)
             ["march on quel'danas"] = "Midnight",
             ["sporefall"] = "Midnight",
             ["the venomous abyss"] = "Midnight",
+            ["the worldcore"] = "Midnight",
+            ["the gearhold"] = "Midnight",
             ["manaforge omega"] = "The War Within",
             ["liberation of undermine"] = "The War Within",
             ["nerub-ar palace"] = "The War Within",

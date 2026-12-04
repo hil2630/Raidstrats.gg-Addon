@@ -21,6 +21,8 @@ local CURRENT_TIER_RAID = "The Voidspire"
 -- Update this list when a new tier launches.
 local RAID_SORT_ORDER = {
     "The Voidspire",
+    "The Worldcore",
+    "The Gearhold",
     "The Dreamrift",
     "March on Quel'Danas",
     "Sporefall",
@@ -50,6 +52,16 @@ local BOSS_SORT_ORDER_BY_RAID = {
         "The Twin Fangs",
         "The Bargained Crown",
         "Ula'tek",
+    },
+    ["The Worldcore"] = {
+        "Azhemoth",
+        "Keth'rezar, Oblivion's Grasp",
+        "Forgewatcher Eccutus",
+        "Vixilath",
+        "Gemellus Prime",
+        "The Oracle",
+        "Echo of Archaedas",
+        "Xal'atath",
     },
 }
 local BACKGROUND_EXISTS_CACHE = {}
@@ -126,6 +138,25 @@ local ARENAS = {
     { key = "ulatek_left", label = "Ula'tek (Left)", raid = "The Venomous Abyss", boss = "Ula'tek", expansion = "Midnight" },
     { key = "ulatek_right", label = "Ula'tek (Right)", raid = "The Venomous Abyss", boss = "Ula'tek", expansion = "Midnight" },
     { key = "ulatek_split", label = "Ula'tek (Broken)", raid = "The Venomous Abyss", boss = "Ula'tek", expansion = "Midnight" },
+
+    -- The Worldcore
+    { key = "full-arena-1796336076936", label = "Azhemoth", raid = "The Worldcore", boss = "Azhemoth", expansion = "Midnight" },
+    { key = "keth-1", label = "Keth'rezar (Phase 1)", raid = "The Worldcore", boss = "Keth'rezar, Oblivion's Grasp", expansion = "Midnight" },
+    { key = "keth-3", label = "Keth'rezar (Phase 2)", raid = "The Worldcore", boss = "Keth'rezar, Oblivion's Grasp", expansion = "Midnight" },
+    { key = "forge-1", label = "Forgewatcher Eccutus", raid = "The Worldcore", boss = "Forgewatcher Eccutus", expansion = "Midnight" },
+    { key = "full-arena-1796336077011", label = "Vixilath", raid = "The Worldcore", boss = "Vixilath", expansion = "Midnight" },
+    { key = "circle-2", label = "Gemellus Prime", raid = "The Worldcore", boss = "Gemellus Prime", expansion = "Midnight" },
+    { key = "circle-1", label = "The Oracle", raid = "The Worldcore", boss = "The Oracle", expansion = "Midnight" },
+    { key = "full-arena-1796336077071", label = "Echo of Archaedas", raid = "The Worldcore", boss = "Echo of Archaedas", expansion = "Midnight" },
+    { key = "xal-full", label = "Xal'atath (Full)", raid = "The Worldcore", boss = "Xal'atath", expansion = "Midnight" },
+    { key = "xal-left-vertical", label = "Xal'atath (Left)", raid = "The Worldcore", boss = "Xal'atath", expansion = "Midnight" },
+    { key = "xal-right-vertical", label = "Xal'atath (Right)", raid = "The Worldcore", boss = "Xal'atath", expansion = "Midnight" },
+    { key = "xal-end", label = "Xal'atath (Last Phase)", raid = "The Worldcore", boss = "Xal'atath", expansion = "Midnight" },
+    { key = "xal-end-2", label = "Xal'atath (Last Phase Broken)", raid = "The Worldcore", boss = "Xal'atath", expansion = "Midnight" },
+
+    -- The Gearhold
+    { key = "gearhold-1", label = "Noctinaxx (Full)", raid = "The Gearhold", boss = "Noctinaxx", expansion = "Midnight" },
+    { key = "gearhold-2", label = "Noctinaxx (Rotated)", raid = "The Gearhold", boss = "Noctinaxx", expansion = "Midnight" },
 }
 
 local function GetBackgroundLookupKeys(bgKey)

@@ -3000,12 +3000,24 @@ function PortraitUtil.InferBossFromBg(bg)
         :gsub("%-p%d+.*$", "")
     return cleaned ~= "" and cleaned or nil
 end
+-- Duplicate portrait files are not shipped; portraits\portrait-aliases.lua maps
+-- their paths to the one bundled file with the same picture.
+function PortraitUtil.ResolveAlias(path)
+    local aliases = Diar.PortraitPathAliases
+    if not aliases or path:sub(1, #PORTRAIT_BASE_PATH) ~= PORTRAIT_BASE_PATH then return path end
+    local rel = path:sub(#PORTRAIT_BASE_PATH + 1)
+    if strlower(rel:sub(-4)) ~= ".tga" then return path end
+    local target = aliases[strlower(rel:sub(1, -5))]
+    return target and (PORTRAIT_BASE_PATH .. target .. ".tga") or path
+end
 function PortraitUtil.BuildCandidates(item)
     if type(item) ~= "table" then return nil end
     local out = {}
     local seenPath = {}
     local function addPath(path)
-        if type(path) ~= "string" or path == "" or seenPath[path] then return end
+        if type(path) ~= "string" or path == "" then return end
+        path = PortraitUtil.ResolveAlias(path)
+        if seenPath[path] then return end
         seenPath[path] = true
         out[#out + 1] = path
     end

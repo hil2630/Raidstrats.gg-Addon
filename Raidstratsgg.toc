@@ -1,4 +1,4 @@
-## Interface: 120000, 120001, 120005, 120007, 120100
+## Interface: 120000, 120001, 120005, 120007, 120100, 120105, 120107, 120200
 
 ## Title: Raidstrats.gg
 ## Author: Bettiold, Nairyana
@@ -29,6 +29,7 @@ custom-renders.lua
 version-check.lua
 minimap-button.lua
 nsrt-integration.lua
+portraits\portrait-aliases.lua
 planner\core\planner-shared.lua
 planner\scene\planner-scene-shared.lua
 planner\scene\planner-edit-mode.lua
