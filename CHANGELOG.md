@@ -1,6 +1,6 @@
 # Changelog
 
-## [Release 1.1.2]
+## [Release 1.1.3]
 
 Added:
 
